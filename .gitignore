@@ -1,0 +1,21 @@
+# APIキー等を含む環境設定ファイル（誤コミット防止）
+.env
+.env.*
+!.env.example
+
+# SQLiteデータベース（ローカルの売買履歴・キャッシュニュース）
+*.db
+*.sqlite
+*.sqlite3
+
+# バックテスト自動出力JSON
+backtest_results/
+
+# 仮想環境・Pythonキャッシュ・OS生成ファイル
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
